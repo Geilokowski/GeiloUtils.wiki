@@ -17,4 +17,5 @@ Admincommands:
 
 ## /pay
 /pay Removes money from your balance and sends it to another player.
+
 `/pay <player> <amount>`
