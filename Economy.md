@@ -21,11 +21,16 @@ Admincommands:
 `/pay <player> <amount>`
 
 ## /balance
-Shows you your current balance `/balance`
+Shows you your current balance 
+
+`/balance`
 
 ## /withdraw
 Removes money from your bankl account and gives it to you as Good ol' Currency items.
+
 `/withdraw <amount>`
 
 ## /deposit
-Takes every Good ol' Currency items in your inventory and converts them to virtual money on your bank account `/deposit`
+Takes every Good ol' Currency items in your inventory and converts them to virtual money on your bank account 
+
+`/deposit`
