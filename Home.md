@@ -5,7 +5,7 @@ GeiloUtils is a mod that doesnt add any new Block or Items to the game. Instead 
 Currently the following features are available:
 - [RTP](https://github.com/Geilokowski/GeiloUtils/wiki/RTP)
 - [Economy](https://github.com/Geilokowski/GeiloUtils/wiki/Economy) (/pay, /deposit, /withdraw, etc.)
-- Permission and Rank system
+- [Permission and Rank system](https://github.com/Geilokowski/GeiloUtils/wiki/Permissions-&-Ranks)
 - Kits
 - Discord integration (Discord to Minecraft Chat and and backwards)
 - Block banning (Removes recipes for blocks and items and makes it unable to place them) 
