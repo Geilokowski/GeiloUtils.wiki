@@ -16,7 +16,7 @@ Admincommands:
 **WARNING:** /deposit and /withdraw are only useable if you have the God ol' Currency mod installed. This is why they are disbaled by default.
 
 ## /pay
-/pay Removes money from your balance and sends it to another player.
+Removes money from your balance and sends it to another player.
 
 Syntax: `/pay <player> <amount>`
 
