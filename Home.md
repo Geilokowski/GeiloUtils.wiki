@@ -7,5 +7,5 @@ Currently the following features are available:
 - [Economy](https://github.com/Geilokowski/GeiloUtils/wiki/Economy) (/pay, /deposit, /withdraw, etc.)
 - [Permission and Rank system](https://github.com/Geilokowski/GeiloUtils/wiki/Permissions-&-Ranks)
 - [Kits](https://github.com/Geilokowski/GeiloUtils/wiki/Kits)
-- [Discord integration](https://github.com/Geilokowski/GeiloUtils/wiki/Discord-Integration)(Discord to Minecraft Chat and and backwards)
+- [Discord integration](https://github.com/Geilokowski/GeiloUtils/wiki/Discord-Integration) (Discord to Minecraft Chat and and backwards)
 - [Block banning](https://github.com/Geilokowski/GeiloUtils/wiki/Block-Banning) (Removes recipes for blocks and items and makes it unable to place them) 
