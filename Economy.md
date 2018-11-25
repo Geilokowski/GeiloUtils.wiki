@@ -12,3 +12,5 @@ Usercommands:
 
 Admincommands:
 1. /geiloeconomy
+
+**Warning: **
