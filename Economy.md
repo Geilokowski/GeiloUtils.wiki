@@ -1,0 +1,14 @@
+# Economy
+
+This is one of the main modules in GeiloUtils. It adds a full economy system to Minecraft which can be very useful for servers.
+
+Commands for the economy system:
+
+Usercommands:
+1. /pay
+2. /balance
+3. /withdraw
+4. /deposit
+
+Admincommands:
+1. /geiloeconomy
