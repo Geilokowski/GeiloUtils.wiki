@@ -3,7 +3,7 @@ Welcome to the GeiloUtils wiki.
 GeiloUtils is a mod that doesnt add any new Block or Items to the game. Instead it adds "little additions" that are mainly useful for servers. This mod is working with forge instead of Sponge so if you dont want to install Sponge on your Server you might think about using GeiloUtils instead because it adds a lot of features that are nomally only available when using Sponge plugins.
 
 Currently the following features are available:
-- RTP
+- [RTP](https://github.com/Geilokowski/GeiloUtils/wiki/RTP)
 - Economy (/pay, /deposit, /withdraw, etc.)
 - Permission and Rank system
 - Kits
