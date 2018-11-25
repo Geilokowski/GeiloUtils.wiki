@@ -34,3 +34,10 @@ Syntax: `/withdraw <amount>`
 Takes every Good ol' Currency items in your inventory and converts them to virtual money on your bank account 
 
 Syntax: `/deposit`
+
+***
+
+## /geiloeconomy
+This is a pretty usesell command currently. Currently you can only enable and disable the Good ol' Currency integration with the command
+
+Syntax: `/geiloeconomy config currency <true/false>`
