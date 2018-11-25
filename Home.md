@@ -8,4 +8,4 @@ Currently the following features are available:
 - [Permission and Rank system](https://github.com/Geilokowski/GeiloUtils/wiki/Permissions-&-Ranks)
 - Kits
 - Discord integration (Discord to Minecraft Chat and and backwards)
-- Block banning (Removes recipes for blocks and items and makes it unable to place them) 
+- [Block banning](https://github.com/Geilokowski/GeiloUtils/wiki/Block-Banning) (Removes recipes for blocks and items and makes it unable to place them) 
