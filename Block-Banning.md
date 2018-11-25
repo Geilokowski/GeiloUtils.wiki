@@ -1,0 +1,2 @@
+# Block Banning
+Sometimes you have to ban Blocks or items from the game if they cause to much lagg or can be used to grief. With this command you can disable crafting recipes for blocks and make it impossible to place them.
