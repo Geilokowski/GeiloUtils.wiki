@@ -13,4 +13,6 @@ Usercommands:
 Admincommands:
 1. /geiloeconomy
 
-**WARNING:** /deposit and /withdraw are only useable if you have the God ol' Currency mod installed. This is why they are d8sbaled by default.
+**WARNING:** /deposit and /withdraw are only useable if you have the God ol' Currency mod installed. This is why they are disbaled by default.
+
+## /pay
