@@ -4,7 +4,7 @@ GeiloUtils is a mod that doesnt add any new Block or Items to the game. Instead 
 
 Currently the following features are available:
 - [RTP](https://github.com/Geilokowski/GeiloUtils/wiki/RTP)
-- Economy (/pay, /deposit, /withdraw, etc.)
+- [Economy](https://github.com/Geilokowski/GeiloUtils/wiki/Economy) (/pay, /deposit, /withdraw, etc.)
 - Permission and Rank system
 - Kits
 - Discord integration (Discord to Minecraft Chat and and backwards)
