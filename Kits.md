@@ -34,7 +34,7 @@ Syntax: `/geilokit setCooldown <KIT_NAME> <COOLDOWN>`. Replace KIT_NAME with the
 
 ## /geilokit addPerm and delPerm
 If you only want to give player with a special rank or permission to be able to use the kit there is also a command for that. To add a permission do /geilokit addPerm.
-Syntax: `/geiloperm addPerm <KIT_NAME> <PERMISSION_NAME>`. Replace KIT_NAME with the name of the kit and PERMISSION_NAME with the permission name.
+Syntax: `/geilokit addPermission <KIT_NAME> <PERMISSION_NAME>`. Replace KIT_NAME with the name of the kit and PERMISSION_NAME with the permission name.
 **NOTE: You have to create the permission first and assign it to a rank. Look at [Permission & Ranks](https://github.com/Geilokowski/GeiloUtils/wiki/Permissions-&-Ranks) for more informations.**
 
 To unassign a permission from a kit simply do /geilokit delPerm.
