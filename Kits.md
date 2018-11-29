@@ -30,7 +30,7 @@ Syntax: `/geilokit delItem <KIT_NAME> <REGISTRY_NAME>`. Replace KIT_NAME with th
 
 ## /geilokit setCooldown
 You may also want to set a cooldown if you dont want the kit do be a one-time kit. Just do /geilokit setCooldown.
-Syntax: `/geilokit setCooldown <KIT_NAME> <COOLDOWN>`. Replace KIT_NAME with the name of the kit and COOLDOWN with the time you have to wait in order to use the kit again. **You have to enter it in milliseconds. By default you can only use each kit one time.**
+Syntax: `/geilokit setCooldown <KIT_NAME> <COOLDOWN>`. Replace KIT_NAME with the name of the kit and COOLDOWN with the time you have to wait in order to use the kit again. **You have to enter it in milliseconds. By default you can use each kit infinitely. Set the cooldown to -1 for a one time use kit.**
 
 ## /geilokit addPerm and delPerm
 If you only want to give player with a special rank or permission to be able to use the kit there is also a command for that. To add a permission do /geilokit addPerm.
